@@ -9,7 +9,8 @@
 <div align="center">
   <a href="https://hostingpodium.com">Website</a> ·
   <a href="mailto:support@hostingpodium.com">Business email</a> ·
-  <a href="https://github.com/AmirMehmood45/hostingpodium-school-management">Open-source school management</a>
+  <a href="https://github.com/AmirMehmood45/hostingpodium-school-management">Open-source school management</a> ·
+  <a href="https://github.com/AmirMehmood45/PodiumPanel">Open-source hosting management</a>
 </div>
 
 <hr>
@@ -22,38 +23,20 @@ I work across the full product and infrastructure lifecycle: designing maintaina
 
 `PHP` · `Python` · `JavaScript` · `MySQL` · `Linux` · `AI engineering` · `SaaS` · `Cloud infrastructure`
 
-## Selected projects
+## Selected open-source projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>HostingPodium School Management</h3>
-      <p>Free and open-source Community Edition for self-hosted school operations, including students, classes, examinations, results, fees, attendance, reports, and teacher workflows.</p>
-      <p><a href="https://github.com/AmirMehmood45/hostingpodium-school-management"><strong>View repository →</strong></a><br>Apache License 2.0</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>PodiumPanel</h3>
-      <p>Community Edition under preparation. A future open project in the HostingPodium ecosystem.</p>
-      <p><em>Repository link will be added when the project is publicly released.</em></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>HostingPodium AI</h3>
-      <p>Proprietary recruitment automation platform developed within the HostingPodium product portfolio.</p>
-      <p><a href="https://hostingpodium.com/products/ai-resume-parser/">Official product information →</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>AIRFMS Cloud ERP</h3>
-      <p>Proprietary enterprise management platform. Source code and private implementation details are not part of this profile.</p>
-      <p><a href="https://hostingpodium.com">HostingPodium website →</a></p>
-    </td>
-  </tr>
-</table>
+| Project | Description |
+| --- | --- |
+| [HostingPodium School Management](https://github.com/AmirMehmood45/hostingpodium-school-management) | Community Edition for self-hosted school operations. Apache License 2.0. |
+| [PodiumPanel Community Edition](https://github.com/AmirMehmood45/PodiumPanel) | Open-source hosting business management, released as a beta for local evaluation and controlled staging. Apache License 2.0. |
 
-## About HostingPodium
+## Roadmap
 
-HostingPodium develops software, AI applications, SaaS products, and cloud engineering solutions. For business enquiries, commercial support, or custom software development:
+[HostingPodium Open Source Roadmap](https://github.com/users/AmirMehmood45/projects/1)
+
+## HostingPodium
+
+HostingPodium develops software, AI applications, SaaS products, and cloud engineering solutions. Proprietary products and private implementation details are not part of these open-source repositories.
 
 **Website:** [hostingpodium.com](https://hostingpodium.com)  
 **Email:** [support@hostingpodium.com](mailto:support@hostingpodium.com)
