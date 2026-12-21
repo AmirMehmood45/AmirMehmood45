@@ -32,7 +32,7 @@ I work across the full product and infrastructure lifecycle: designing maintaina
 
 ## Roadmap
 
-[HostingPodium Open Source Roadmap](https://github.com/users/AmirMehmood45/projects/1)
+The public [HostingPodium Open Source Roadmap](https://github.com/users/AmirMehmood45/projects/1) tracks release milestones and maintenance tasks.
 
 ## HostingPodium
 
