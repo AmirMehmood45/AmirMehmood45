@@ -29,6 +29,7 @@ I work across the full product and infrastructure lifecycle: designing maintaina
 | --- | --- |
 | [HostingPodium School Management](https://github.com/AmirMehmood45/hostingpodium-school-management) | Community Edition for self-hosted school operations. Apache License 2.0. |
 | [PodiumPanel Community Edition](https://github.com/AmirMehmood45/PodiumPanel) | Open-source hosting business management, released as a beta for local evaluation and controlled staging. Apache License 2.0. |
+| [HostingPodium AI Doctor](https://github.com/AmirMehmood45/hostingpodium-ai-doctor) | Offline, privacy-first diagnostics for local AI bottlenecks, GPU offloading, VRAM pressure, and thermal conditions. Apache License 2.0. |
 
 ## Roadmap
 
